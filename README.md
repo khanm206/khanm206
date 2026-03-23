@@ -35,6 +35,7 @@
 ## 🌐 Connect With Me
 
 * LinkedIn: http://linkedin.com/in/moin-khan1119
+* Email: moinkhan1119rja@gmail.com
 
 ---
 
