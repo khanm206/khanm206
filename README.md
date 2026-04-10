@@ -1,4 +1,4 @@
-![cd583d5b-a142-4056-b34d-e469bcb0b8aa](https://github.com/user-attachments/assets/8dda2f0f-42b1-4f03-881c-26c648f5f1a0)
+<img width="1536" height="1024" alt="EC42FB23-0C37-49FD-B8E2-3667A432E686" src="https://github.com/user-attachments/assets/98b00832-6211-428d-a7a4-dce7275daca4" />
 <!-- Animated Typing Header -->
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00C2FF&center=true&vCenter=true&width=1000&lines=Hi+I'm+Moin+👋;Frontend+Website+Developer;I+build+modern+responsive+websites;React+%7C+Next.js+%7C+Tailwind+%7C+JavaScript;Based+in+London+UK)](https://git.io/typing-svg)
 
