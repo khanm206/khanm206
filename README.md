@@ -1,5 +1,5 @@
 <!-- Animated Typing Header -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00C2FF&center=true&vCenter=true&width=1000&lines=Hi+I'm+Moin+👋;Frontend+Website+Developer;I+build+modern+responsive+websites;React+%7C+Tailwind+%7C+JavaScript;Based+in+London+UK)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00C2FF&center=true&vCenter=true&width=1000&lines=Hi+I'm+Moin+👋;Frontend+Website+Developer;I+build+modern+responsive+websites;React+%7C+Next.js+%7C+Tailwind+%7C+JavaScript;Based+in+London+UK)](https://git.io/typing-svg)
 
 ---
 
@@ -25,7 +25,7 @@ Hi, I'm **Moin** — a Frontend Website Developer focused on building clean, res
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### 🧰 Tools & Deployment
+### 🧰 Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-FF6C37?style=for-the-badge&logo=api&logoColor=white)
